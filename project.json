@@ -1,0 +1,24 @@
+{
+  "overview": "FSXPilot Flight Plan Generator — a web app for Microsoft Flight Simulator (FSX) pilots to configure aircraft, set flight parameters, and generate FSXPilot-compatible flight plan scripts. Features 142 aircraft presets, real-time script generation, and source code export for GitHub deployment.",
+  "features": [
+    "142 aircraft presets (one per type) with performance defaults",
+    "Searchable aircraft selection modal by name, manufacturer, or type",
+    "Configure V1/VR/V2, climb rate, descent rate, flight level, flaps, approach speed",
+    "5 accordion sections: takeoff, climb, cruise, descent, approach",
+    "Real-time FSXPilot script generation",
+    "Copy to clipboard and download as .fpl file",
+    "Export full source code as ZIP for GitHub",
+    "Dark aviation theme with navy and blue accents"
+  ],
+  "category": "productivity",
+  "tags": [
+    "flight-simulator",
+    "fsx",
+    "fsxpilot",
+    "flight-planning",
+    "aviation",
+    "presets",
+    "script-generator"
+  ],
+  "last_updated": "2026-04-28T20:00:28.465Z"
+}

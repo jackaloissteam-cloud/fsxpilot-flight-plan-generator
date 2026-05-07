@@ -1,0 +1,17 @@
+type FlightPlan = 
+ record {
+   aircraftType: text;
+   id: nat;
+   name: text;
+   parameters: text;
+   script: text;
+ };
+service : {
+  createFlightPlan: (name: text, aircraftType: text, parameters: text,
+   script: text) -> (nat);
+  deleteFlightPlan: (id: nat) -> ();
+  getAllFlightPlans: () -> (vec FlightPlan) query;
+  getFlightPlan: (id: nat) -> (opt FlightPlan) query;
+  updateFlightPlan: (id: nat, name: text, aircraftType: text, parameters:
+   text, script: text) -> ();
+}
